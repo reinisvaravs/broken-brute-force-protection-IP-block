@@ -19,7 +19,7 @@ if (!usernamesWordlistPath) {
   console.error(
     styleText(
       "red",
-      "Usage: node index.js <usernames-wordlist-path> <passwords-wordlist-path>",
+      "Usage: node index.js <usernames-wordlist-path> <passwords-wordlist-path> <lab-subdomain> <session-cookie>",
     ),
   );
   process.exit(1);
@@ -30,7 +30,7 @@ if (!passwordsWordlistPath) {
   console.error(
     styleText(
       "red",
-      "Usage: node index.js <usernames-wordlist-path> <passwords-wordlist-path>",
+      "Usage: node index.js <usernames-wordlist-path> <passwords-wordlist-path> <lab-subdomain> <session-cookie>",
     ),
   );
   process.exit(1);
